@@ -1,0 +1,19 @@
+{
+  "destination": "release",
+  "tag": "co-releases-v1-3130",
+  "folder": "YouTube__watch_20260708113008_ea9314",
+  "base_name": "Ghostantanieh_Movie_62-VbU85aWA_1080p.mp4",
+  "is_split": false,
+  "part_count": 1,
+  "release_url": "https://github.com/ymf6366-creator/Cloud-Downloads-torr2/releases/tag/co-releases-v1-3130",
+  "files": [
+    {
+      "name": "Ghostantanieh_Movie_62-VbU85aWA_1080p.mp4",
+      "url": "https://github.com/ymf6366-creator/Cloud-Downloads-torr2/releases/download/co-releases-v1-3130/Ghostantanieh_Movie_62-VbU85aWA_1080p.mp4",
+      "api_url": "https://api.github.com/repos/ymf6366-creator/Cloud-Downloads-torr2/releases/assets/470204141",
+      "id": 470204141,
+      "size": 1149684090,
+      "download_count": 0
+    }
+  ]
+}
